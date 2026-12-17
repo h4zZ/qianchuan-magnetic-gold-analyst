@@ -77,7 +77,7 @@ headers:
 Pass it with:
 
 ```bash
-ecommerce-ad-analyst analyze --input my-report.csv --mapping mapping.json
+qianchuan-magnetic-gold-analyst analyze --input my-report.csv --mapping mapping.json
 ```
 
 If `level` is absent, pass `--level account`, `--level campaign`,

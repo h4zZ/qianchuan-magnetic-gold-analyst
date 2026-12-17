@@ -23,8 +23,8 @@ The output should be `3.10`, `3.11`, `3.12`, or a higher stable version.
 
 Place the project in a folder you control, for example:
 
-- Windows: `D:\Tools\ecommerce-ad-analyst`
-- macOS/Linux: `/Users/your-name/Tools/ecommerce-ad-analyst`
+- Windows: `D:\Tools\qianchuan-magnetic-gold-analyst`
+- macOS/Linux: `/Users/your-name/Tools/qianchuan-magnetic-gold-analyst`
 
 Do not put real advertising exports inside a public code directory. Keep them in a
 private folder such as `data/`.
@@ -34,7 +34,7 @@ private folder such as `data/`.
 Windows PowerShell:
 
 ```powershell
-cd "D:\Tools\ecommerce-ad-analyst"
+cd "D:\Tools\qianchuan-magnetic-gold-analyst"
 python -m venv .venv
 .\.venv\Scripts\Activate.ps1
 ```
@@ -50,7 +50,7 @@ Set-ExecutionPolicy -Scope Process -ExecutionPolicy Bypass
 macOS / Linux:
 
 ```bash
-cd /Users/your-name/Tools/ecommerce-ad-analyst
+cd /Users/your-name/Tools/qianchuan-magnetic-gold-analyst
 python3 -m venv .venv
 source .venv/bin/activate
 ```
@@ -67,7 +67,7 @@ python -m pip install -e .
 Check:
 
 ```powershell
-ecommerce-ad-analyst --help
+qianchuan-magnetic-gold-analyst --help
 ```
 
 If the command is unavailable, use:
@@ -81,7 +81,7 @@ python -m ecommerce_ad_analyst --help
 Windows PowerShell:
 
 ```powershell
-ecommerce-ad-analyst analyze `
+qianchuan-magnetic-gold-analyst analyze `
   --input examples/sample-data/ads_daily.csv `
   --business-inputs examples/sample-data/business_inputs.csv `
   --db data/analyst.sqlite3 `
@@ -93,7 +93,7 @@ ecommerce-ad-analyst analyze `
 macOS / Linux:
 
 ```bash
-ecommerce-ad-analyst analyze \
+qianchuan-magnetic-gold-analyst analyze \
   --input examples/sample-data/ads_daily.csv \
   --business-inputs examples/sample-data/business_inputs.csv \
   --db data/analyst.sqlite3 \
@@ -150,7 +150,7 @@ option, UTF-8 BOM or GB18030 usually works better for Chinese headers.
 Windows PowerShell:
 
 ```powershell
-ecommerce-ad-analyst analyze `
+qianchuan-magnetic-gold-analyst analyze `
   --input "C:\my-data\ads-export.csv" `
   --business-inputs "C:\my-data\products.csv" `
   --db data\analyst.sqlite3 `
@@ -160,7 +160,7 @@ ecommerce-ad-analyst analyze `
 If the CSV has only one level, pass `--level`:
 
 ```powershell
-ecommerce-ad-analyst analyze --input account.csv --level account --db data/analyst.sqlite3 --output-dir reports
+qianchuan-magnetic-gold-analyst analyze --input account.csv --level account --db data/analyst.sqlite3 --output-dir reports
 ```
 
 If the columns differ, create `mapping.json`:
@@ -182,7 +182,7 @@ If the columns differ, create `mapping.json`:
 Run:
 
 ```powershell
-ecommerce-ad-analyst analyze --input my-report.csv --mapping mapping.json --db data/analyst.sqlite3 --output-dir reports
+qianchuan-magnetic-gold-analyst analyze --input my-report.csv --mapping mapping.json --db data/analyst.sqlite3 --output-dir reports
 ```
 
 ## 9. Build history over multiple days
@@ -190,9 +190,9 @@ ecommerce-ad-analyst analyze --input my-report.csv --mapping mapping.json --db d
 Import each export into the same database:
 
 ```powershell
-ecommerce-ad-analyst import --input day-01.csv --db data/analyst.sqlite3
-ecommerce-ad-analyst import --input day-02.csv --db data/analyst.sqlite3
-ecommerce-ad-analyst analyze --no-import --db data/analyst.sqlite3 --output-dir reports
+qianchuan-magnetic-gold-analyst import --input day-01.csv --db data/analyst.sqlite3
+qianchuan-magnetic-gold-analyst import --input day-02.csv --db data/analyst.sqlite3
+qianchuan-magnetic-gold-analyst analyze --no-import --db data/analyst.sqlite3 --output-dir reports
 ```
 
 Rows are upserted by `date + level + entity_id`. Re-importing a corrected export
@@ -204,7 +204,7 @@ for the same key replaces the stored row.
 |---|---|
 | `python` is not recognized | Reinstall Python and enable **Add python.exe to PATH**, or use the full Python path. |
 | PowerShell blocks `Activate.ps1` | Run `Set-ExecutionPolicy -Scope Process -ExecutionPolicy Bypass` in the current window only. |
-| `ecommerce-ad-analyst` is not recognized | Use `python -m ecommerce_ad_analyst --help`. |
+| `qianchuan-magnetic-gold-analyst` is not recognized | Use `python -m ecommerce_ad_analyst --help`. |
 | CSV cannot decode | Re-export as UTF-8 BOM or GB18030. Do not save sensitive files to a public folder. |
 | Missing date / spend / GMV / orders | Rename columns or create a JSON mapping. |
 | Reports have “缺失” instead of 0 | The source data was missing. Do not manually replace missing with zero. |

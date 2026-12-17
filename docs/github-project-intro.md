@@ -1,40 +1,34 @@
 # GitHub Project Introduction
 
-This page is for the repository owner to copy into GitHub during release. It is
-not displayed inside the normal user tutorial.
+This page records the repository metadata used for the public release.
 
 ## Repository
 
-- Repository name: `ecommerce-ad-analyst`
+- Repository name: `qianchuan-magnetic-gold-analyst`
 - Owner: `h4zZ`
+- URL: `https://github.com/h4zZ/qianchuan-magnetic-gold-analyst`
 - Visibility: public
-- Do not initialize with a README, LICENSE or `.gitignore` when pushing the
-  prepared release directory.
 
-## Chinese repository description
+## Descriptions
 
-本地优先的电商广告 CSV 分析工具：清洗字段、计算 ROI 与订单指标、诊断广告计划、商品和视频表现，并生成 JSON、Markdown、HTML、Excel 报告。
+### English
 
-## English repository description
+A general-purpose e-commerce advertising analytics tool. Import CSV data, analyze ROI, diagnose campaigns, and generate reports.
 
-A local-first analytics toolkit for ecommerce advertising CSV data. Clean fields, calculate ROI and order metrics, diagnose campaigns, products and creatives, and generate JSON, Markdown, HTML and Excel reports.
+### 中文
+
+抖音千川、快手磁力金牛广告数据分析工具，支持 CSV 导入、ROI 分析、广告诊断及多格式报告生成。
 
 ## Topics
 
-Use these in the GitHub “About” settings:
-
-- `ecommerce`
-- `advertising`
-- `marketing-analytics`
+- `qianchuan`
+- `magnetic-gold`
+- `kuaishou`
+- `douyin`
 - `roi`
-- `csv`
-- `reporting`
-- `python`
-- `openpyxl`
-- `sqlite`
-- `data-analysis`
-
-Additional topics can be added later only when they reflect shipped features.
+- `ecommerce`
+- `ad-analytics`
+- `advertising`
 
 ## Feature highlights
 
@@ -46,19 +40,9 @@ Additional topics can be added later only when they reflect shipped features.
 - Data-quality first: flags negatives, impossible ratios, spend without orders and extreme ROI.
 - Conservative advice: numeric recommendations are withheld when evidence is insufficient.
 
-## Recommended README first-page layout
+## Platform capability statement
 
-1. Project title and one-line Chinese/English description.
-2. Badge row: Python version, supported OS and release-candidate license.
-3. Hero screenshot of the fictional HTML report.
-4. “Why use this” section with three use cases.
-5. Feature highlights.
-6. Quick start command using bundled fictional data.
-7. Installation for Windows, macOS and Linux.
-8. CSV schema and business-input schema.
-9. Sample report links and what to look for.
-10. Limitations and safety boundary.
-11. Documentation links.
-12. Contributing, security and provenance/license links.
-13. Roadmap.
-14. License and provenance notice.
+This tool implements a generic CSV import and analysis framework. Qianchuan and
+Magnetic Gold data adaptation is achieved through field aliases and mapping JSON.
+The tool does not include platform API auto-collection, browser automation,
+auto-login, or backend interface calls.

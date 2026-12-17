@@ -34,7 +34,7 @@ class ReportTests(unittest.TestCase):
             self.assertEqual(metrics["actual_roi"], round(metrics["gmv"] / metrics["spend"], 4))
             self.assertEqual(metrics["spend"], 8970.0)
             html = Path(reports["html"]).read_text(encoding="utf-8")
-            self.assertIn("Ecommerce Ad Analyst 分析报告", html)
+            self.assertIn("千川与磁力金牛广告分析报告", html)
             self.assertIn("Campaign Beta", html)
             wb = load_workbook(reports["xlsx"], read_only=True)
             try:

@@ -1,14 +1,14 @@
-# Ecommerce Ad Analyst / 电商广告数据分析工具
+# 千川与磁力金牛广告分析工具 / Qianchuan & Magnetic Gold Ad Analyst
 
 [![Python](https://img.shields.io/badge/Python-3.10%2B-3776AB)](https://www.python.org/)
 [![Platform](https://img.shields.io/badge/Platform-Windows%20%7C%20macOS%20%7C%20Linux-informational)](#%E5%AE%89%E8%A3%85)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 
-**English:** A local-first analytics toolkit for ecommerce advertising CSV data. Clean fields, calculate ROI and order metrics, diagnose campaigns, products and creatives, and generate JSON, Markdown, HTML and Excel reports.
+**English:** A general-purpose e-commerce advertising analytics tool for Qianchuan and Magnetic Gold CSV exports. Import data, analyze ROI and campaign performance, diagnose issues, and generate JSON, Markdown, HTML and Excel reports.
 
-**中文：** 本地优先的电商广告 CSV 分析工具：清洗字段、计算 ROI 与订单指标、诊断广告计划、商品和视频表现，并生成 JSON、Markdown、HTML、Excel 报告。
+**中文：** 千川与磁力金牛广告数据分析工具：支持导入平台导出的 CSV，清洗字段、计算 ROI 与订单指标，诊断广告计划、商品和视频表现，并生成 JSON、Markdown、HTML、Excel 报告。
 
-> 公开版 `0.1.0`。所有示例数据和示例报告均为虚构数据。工具只读分析，不登录广告平台，不读取 Cookie，也不会修改预算、出价或计划状态。许可证与来源说明见 [PROVENANCE.md](PROVENANCE.md)。
+> 公开版 `0.1.0`。支持导入千川、磁力金牛等平台导出的 CSV 数据进行本地分析。所有示例数据和示例报告均为虚构数据。工具只读分析，不登录广告平台，不调用平台 API，不读取 Cookie，也不会修改预算、出价或计划状态。许可证与来源说明见 [PROVENANCE.md](PROVENANCE.md)。
 
 ![示例报告预览](examples/sample-report/preview.png)
 
@@ -43,7 +43,7 @@
 
 ### 为什么需要这个工具
 
-广告后台通常能导出 CSV，但运营仍需要反复手工合并数据、计算 ROI、筛选异常计划、核对商品表现并整理日报。Ecommerce Ad Analyst 把重复步骤整理为一条本地命令：
+千川、磁力金牛等广告后台通常能导出 CSV，但运营仍需要反复手工合并数据、计算 ROI、筛选异常计划、核对商品表现并整理日报。Qianchuan & Magnetic Gold Ad Analyst 把重复步骤整理为一条本地命令：
 
 ```text
 CSV → 清洗/标准化 → SQLite 历史 → 指标计算 → 计划/商品/素材诊断 → 异常识别 → JSON/Markdown/HTML/Excel
@@ -51,7 +51,7 @@ CSV → 清洗/标准化 → SQLite 历史 → 指标计算 → 计划/商品/�
 
 ### 主要功能
 
-- **通用 CSV 导入**：支持 UTF-8、UTF-8 BOM、UTF-16、GB18030/GBK 编码，以及逗号、制表符、分号分隔。
+- **通用 CSV 导入**：支持 UTF-8、UTF-8 BOM、UTF-16、GB18030/GBK 编码，以及逗号、制表符、分号分隔。千川、磁力金牛的字段适配通过字段别名和映射 JSON 实现。
 - **字段自动识别**：支持常见中英文字段名，也可以使用 JSON 映射文件指定列名。
 - **数据清洗**：日期规范化、货币符号和千分位处理、重复行聚合、缺失值保留。
 - **核心指标**：花费、GMV、订单、净 GMV、净订单、实际 ROI、平台净 ROI、CTR、CVR、CPA、CPC、CPM、客单价。
@@ -62,6 +62,8 @@ CSV → 清洗/标准化 → SQLite 历史 → 指标计算 → 计划/商品/�
 - **异常识别**：负值、零花费正 GMV、点击大于曝光、无点击有订单、极端 ROI 等。
 - **多种报告**：JSON 便于二次开发，Markdown 便于日报，HTML 便于分享，Excel 便于运营复核。
 - **本地优先**：无需 API Key、Cookie 或平台登录；数据默认保存在本机。
+
+> **平台能力说明**：本工具当前实现为通用 CSV 导入和分析框架。千川、磁力金牛的数据适配通过字段别名和映射 JSON 实现，不包含平台 API 自动采集、自动登录或后台接口调用。
 
 ### 适合谁使用
 
@@ -92,13 +94,13 @@ python --version
 Windows PowerShell：
 
 ```powershell
-cd "D:\path\to\ecommerce-ad-analyst"
+cd "D:\path\to\qianchuan-magnetic-gold-analyst"
 ```
 
 macOS / Linux：
 
 ```bash
-cd /path/to/ecommerce-ad-analyst
+cd /path/to/qianchuan-magnetic-gold-analyst
 ```
 
 ### 第 2 步：创建虚拟环境
@@ -136,7 +138,7 @@ python -m pip install -e .
 ### 第 4 步：确认安装成功
 
 ```powershell
-ecommerce-ad-analyst --help
+qianchuan-magnetic-gold-analyst --help
 ```
 
 如果命令不可用，可以改用模块方式：
@@ -166,7 +168,7 @@ python -m ecommerce_ad_analyst --help
 Windows PowerShell：
 
 ```powershell
-ecommerce-ad-analyst analyze `
+qianchuan-magnetic-gold-analyst analyze `
   --input examples/sample-data/ads_daily.csv `
   --business-inputs examples/sample-data/business_inputs.csv `
   --db data/analyst.sqlite3 `
@@ -178,7 +180,7 @@ ecommerce-ad-analyst analyze `
 macOS / Linux：
 
 ```bash
-ecommerce-ad-analyst analyze \
+qianchuan-magnetic-gold-analyst analyze \
   --input examples/sample-data/ads_daily.csv \
   --business-inputs examples/sample-data/business_inputs.csv \
   --db data/analyst.sqlite3 \
@@ -202,7 +204,7 @@ reports/
 把广告后台导出的 CSV 放到一个私有目录，例如 `data/`，然后运行：
 
 ```powershell
-ecommerce-ad-analyst analyze `
+qianchuan-magnetic-gold-analyst analyze `
   --input "C:\my-data\ads-export.csv" `
   --business-inputs "C:\my-data\products.csv" `
   --db data\analyst.sqlite3 `
@@ -212,7 +214,7 @@ ecommerce-ad-analyst analyze `
 如果 CSV 没有 `level` 列，指定默认层级：
 
 ```powershell
-ecommerce-ad-analyst analyze --input account.csv --level account --db data/analyst.sqlite3 --output-dir reports
+qianchuan-magnetic-gold-analyst analyze --input account.csv --level account --db data/analyst.sqlite3 --output-dir reports
 ```
 
 如果列名不同，创建 `mapping.json`：
@@ -232,19 +234,19 @@ ecommerce-ad-analyst analyze --input account.csv --level account --db data/analy
 运行：
 
 ```powershell
-ecommerce-ad-analyst analyze --input my-report.csv --mapping mapping.json --db data/analyst.sqlite3 --output-dir reports
+qianchuan-magnetic-gold-analyst analyze --input my-report.csv --mapping mapping.json --db data/analyst.sqlite3 --output-dir reports
 ```
 
 ### 只导入历史，不生成报告
 
 ```powershell
-ecommerce-ad-analyst import --input day-01.csv --db data/analyst.sqlite3
+qianchuan-magnetic-gold-analyst import --input day-01.csv --db data/analyst.sqlite3
 ```
 
 ### 已有数据库，只分析
 
 ```powershell
-ecommerce-ad-analyst analyze --no-import --db data/analyst.sqlite3 --output-dir reports
+qianchuan-magnetic-gold-analyst analyze --no-import --db data/analyst.sqlite3 --output-dir reports
 ```
 
 ---
@@ -365,7 +367,7 @@ sku_001,Product One,139,55,12,2%,3,5%,2%,1%,500,200,600,500
 2. Open PowerShell in the project folder.
 
    ```powershell
-   cd "D:\path\to\ecommerce-ad-analyst"
+   cd "D:\path\to\qianchuan-magnetic-gold-analyst"
    ```
 
 3. Create and activate a virtual environment.
@@ -392,25 +394,25 @@ sku_001,Product One,139,55,12,2%,3,5%,2%,1%,500,200,600,500
 5. Verify.
 
    ```powershell
-   ecommerce-ad-analyst --help
+   qianchuan-magnetic-gold-analyst --help
    ```
 
 #### macOS / Linux
 
 ```bash
-git clone https://github.com/h4zZ/ecommerce-ad-analyst.git
-cd ecommerce-ad-analyst
+git clone https://github.com/h4zZ/qianchuan-magnetic-gold-analyst.git
+cd qianchuan-magnetic-gold-analyst
 python3 -m venv .venv
 source .venv/bin/activate
 python -m pip install --upgrade pip
 python -m pip install -e .
-ecommerce-ad-analyst --help
+qianchuan-magnetic-gold-analyst --help
 ```
 
 ### Quick start
 
 ```bash
-ecommerce-ad-analyst analyze \
+qianchuan-magnetic-gold-analyst analyze \
   --input examples/sample-data/ads_daily.csv \
   --business-inputs examples/sample-data/business_inputs.csv \
   --db data/analyst.sqlite3 \
@@ -441,7 +443,7 @@ See [docs/data-format.md](docs/data-format.md) for aliases, JSON mapping and bus
 
 ### Limitations
 
-- No platform login, browser automation, cookie access or ad-account collection is included.
+- No platform API auto-collection, browser automation, cookie access or ad-account changes is included. Qianchuan and Magnetic Gold support is via CSV import and field mapping.
 - No automatic budget, bid or campaign changes.
 - ROI recommendations depend on imported data quality and optional cost inputs.
 - The tool does not perform creative-content understanding or statistical causal inference.
@@ -474,10 +476,10 @@ No credentials are required. Report security issues privately as described in [S
 
 ## 项目名称 / Project names
 
-- English: **Ecommerce Ad Analyst**
-- 中文：**电商广告数据分析工具**
-- Suggested repository: `h4zZ/ecommerce-ad-analyst`
+- English: **Qianchuan & Magnetic Gold Ad Analyst**
+- 中文：**千川与磁力金牛广告分析工具**
+- Repository: `h4zZ/qianchuan-magnetic-gold-analyst`
 
 ## Suggested GitHub topics
 
-`ecommerce`, `advertising`, `marketing-analytics`, `roi`, `csv`, `reporting`, `python`, `openpyxl`, `sqlite`, `data-analysis`
+`qianchuan`, `magnetic-gold`, `kuaishou`, `douyin`, `roi`, `ecommerce`, `ad-analytics`, `advertising`

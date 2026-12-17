@@ -1,6 +1,6 @@
 # Contributing
 
-Thanks for improving Ecommerce Ad Analyst.
+Thanks for improving Qianchuan & Magnetic Gold Ad Analyst.
 
 ## Before opening an issue
 

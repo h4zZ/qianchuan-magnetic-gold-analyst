@@ -1,3 +1,3 @@
-"""Ecommerce Ad Analyst package."""
+"""Qianchuan & Magnetic Gold Ad Analyst package."""
 
 __version__ = "0.1.0"

@@ -20,7 +20,7 @@ class CLITests(unittest.TestCase):
             with self.assertRaises(SystemExit) as ctx:
                 main(["--version"])
         self.assertEqual(ctx.exception.code, 0)
-        self.assertIn(f"ecommerce-ad-analyst {__version__}", buffer.getvalue())
+        self.assertIn(f"qianchuan-magnetic-gold-analyst {__version__}", buffer.getvalue())
 
 
 if __name__ == "__main__":

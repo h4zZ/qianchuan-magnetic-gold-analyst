@@ -20,10 +20,10 @@ def _common_import_args(parser: argparse.ArgumentParser) -> None:
 
 def _parser() -> argparse.ArgumentParser:
     parser = argparse.ArgumentParser(
-        prog="ecommerce-ad-analyst",
-        description="电商广告数据分析工具：导入 CSV，分析 ROI、计划、商品、素材并生成报告。",
+        prog="qianchuan-magnetic-gold-analyst",
+        description="千川与磁力金牛广告分析工具：导入 CSV，分析 ROI、计划、商品、素材并生成报告。",
     )
-    parser.add_argument("--version", action="version", version=f"ecommerce-ad-analyst {__version__}")
+    parser.add_argument("--version", action="version", version=f"qianchuan-magnetic-gold-analyst {__version__}")
     sub = parser.add_subparsers(dest="command", required=True)
 
     imp = sub.add_parser("import", help="将 CSV 导入本地 SQLite")

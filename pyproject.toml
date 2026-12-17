@@ -3,14 +3,14 @@ requires = ["setuptools>=68"]
 build-backend = "setuptools.build_meta"
 
 [project]
-name = "ecommerce-ad-analyst"
+name = "qianchuan-magnetic-gold-analyst"
 version = "0.1.0"
-description = "An open-source analytics toolkit for ecommerce advertising data."
+description = "抖音千川、快手磁力金牛广告数据分析工具，支持 ROI、GMV、订单、广告诊断与多维度报告。"
 readme = "README.md"
 requires-python = ">=3.10"
 license = "MIT"
 authors = [{ name = "h4zZ" }]
-keywords = ["ecommerce", "advertising", "analytics", "roi", "csv", "reporting"]
+keywords = ["qianchuan", "magnetic-gold", "kuaishou", "douyin", "roi", "ecommerce", "ad-analytics", "csv", "reporting"]
 classifiers = [
   "Development Status :: 3 - Alpha",
   "Intended Audience :: End Users/Desktop",
@@ -26,7 +26,7 @@ dependencies = ["openpyxl>=3.1,<4"]
 dev = []
 
 [project.scripts]
-ecommerce-ad-analyst = "ecommerce_ad_analyst.cli:main"
+qianchuan-magnetic-gold-analyst = "ecommerce_ad_analyst.cli:main"
 
 [tool.setuptools.packages.find]
 where = ["src"]

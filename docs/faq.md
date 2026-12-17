@@ -43,7 +43,7 @@ These three metrics are not interchangeable.
 Pass `--input` more than once:
 
 ```bash
-ecommerce-ad-analyst import --input a.csv --input b.csv --db data/analyst.sqlite3
+qianchuan-magnetic-gold-analyst import --input a.csv --input b.csv --db data/analyst.sqlite3
 ```
 
 Or import files one at a time into the same database.
@@ -77,7 +77,7 @@ Set-ExecutionPolicy -Scope Process -ExecutionPolicy Bypass
 
 Do not permanently disable the system execution policy.
 
-## What if `ecommerce-ad-analyst` is not recognized?
+## What if `qianchuan-magnetic-gold-analyst` is not recognized?
 
 Use the module form:
 

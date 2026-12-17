@@ -123,7 +123,7 @@ def render_markdown(result: dict[str, Any]) -> str:
     summary = result.get("summary", {})
     metrics = summary.get("metrics", {})
     lines = [
-        "# Ecommerce Ad Analyst 分析报告",
+        "# 千川与磁力金牛广告分析报告",
         "",
         f"- 数据区间：{meta.get('start_date')} 至 {meta.get('end_date')}",
         f"- 生成时间：{meta.get('generated_at')}",
@@ -285,7 +285,7 @@ def render_html(result: dict[str, Any]) -> str:
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Ecommerce Ad Analyst 分析报告</title>
+<title>千川与磁力金牛广告分析报告</title>
 <style>
 :root{{--bg:#f5f7fb;--card:#fff;--text:#172033;--muted:#64748b;--line:#e2e8f0;--blue:#2563eb;--green:#059669;--amber:#f59e0b}}
 *{{box-sizing:border-box}}body{{margin:0;background:var(--bg);color:var(--text);font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","Microsoft YaHei",Arial,sans-serif}}
@@ -300,7 +300,7 @@ ul{{line-height:1.85}}footer{{margin-top:34px;color:var(--muted);font-size:13px;
 </style>
 </head>
 <body><main>
-<h1>Ecommerce Ad Analyst 分析报告</h1>
+<h1>千川与磁力金牛广告分析报告</h1>
 <div class="sub">数据区间：{html.escape(str(meta.get('start_date')))} 至 {html.escape(str(meta.get('end_date')))} · 生成时间：{html.escape(str(meta.get('generated_at')))} · 范围：{html.escape(str(meta.get('selection_scope')))} · 记录数：{meta.get('records_in_scope')}</div>
 <div class="cards">{card_html}</div>
 <div class="note">口径说明：实际ROI = GMV / 花费；平台净ROI = 净GMV / 花费。业务净ROI与保本ROI需要单独导入商品成本、退款、退货、取消等数据。缺失值显示为“缺失”，不按 0 计算。</div>

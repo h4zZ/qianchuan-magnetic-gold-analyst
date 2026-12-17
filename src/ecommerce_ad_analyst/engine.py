@@ -470,7 +470,7 @@ def analyze(records: list[dict[str, Any]], business: dict[str, Any], *, start_da
             top_issues.append(f"账户花费与计划花费合计存在差异：{account_spend - campaign_spend:.2f}")
     result = {
         "meta": {
-            "tool": "ecommerce-ad-analyst",
+            "tool": "qianchuan-magnetic-gold-analyst",
             "version": "0.1.0",
             "generated_at": datetime.now().isoformat(timespec="seconds"),
             "start_date": start_date,
