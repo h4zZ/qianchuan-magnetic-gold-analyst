@@ -61,4 +61,4 @@ Additional topics can be added later only when they reflect shipped features.
 11. Documentation links.
 12. Contributing, security and provenance/license links.
 13. Roadmap.
-14. License and pending-provenance notice.
+14. License and provenance notice.
