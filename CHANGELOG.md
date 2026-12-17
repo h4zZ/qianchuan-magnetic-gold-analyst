@@ -1,8 +1,8 @@
 # Changelog
 
-## 0.1.0 - 2026-12-16
+## 0.1.0 - 2026-12-17
 
-Pre-publication release candidate. This version has not been uploaded or published.
+First public release.
 
 - Added generic CSV ingestion and field mapping.
 - Added local SQLite history storage.
@@ -16,9 +16,8 @@ Pre-publication release candidate. This version has not been uploaded or publish
 - Excluded platform collection, browser login, private request parameters and
   real business data from the source project.
 
-## Pending before publication
+## Release status
 
-- Maintain owner must review and confirm the internal business-rule lineage in
+- Repository owner confirmed the internal business-rule lineage in
   `PROVENANCE.md`.
-- Maintain owner must confirm the license text and repository visibility.
-- Do not upload until those items are resolved.
+- License and repository visibility were confirmed before publication.

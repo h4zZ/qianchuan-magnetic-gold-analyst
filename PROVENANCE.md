@@ -1,8 +1,7 @@
 # Provenance and License Review
 
-Status: release candidate. This file records code origins for pre-publication
-review. Do not publish until every item marked “Pending confirmation” is
-confirmed by the repository owner.
+Status: published. This file records code origins and the maintainer's release
+confirmation.
 
 ## Review conclusion
 
@@ -10,8 +9,8 @@ confirmed by the repository owner.
   release.
 - The implementation reuses generic concepts from the internal project, but no
   substantial contiguous code block was copied.
-- The right to publish the internal business-rule lineage still requires
-  owner confirmation.
+- The repository owner confirmed on 2026-12-17 that the project is
+  self-developed/organized with Codex and approved public release under MIT.
 - No third-party source code is vendored.
 - No platform collection, login, cookie, browser-profile or real-business-data
   code is included.
@@ -62,12 +61,10 @@ corresponding internal files found only generic boilerplate, field names,
 function names and short SQL-style fragments. This is evidence of a rewritten
 implementation, not a legal conclusion.
 
-### Pending confirmation
+### Release confirmation
 
-The maintainer must confirm ownership or permission for publishing the internal
-business logic and diagnostic rule design. If that cannot be confirmed, the
-affected rule logic should be rewritten again, removed, or published only after
-obtaining written permission.
+On 2026-12-17, the repository owner confirmed that the project is
+self-developed/organized with Codex and approved public release under MIT.
 
 ## Third-party dependencies
 
@@ -103,11 +100,9 @@ Dependencies are installed separately by the user; they are not vendored.
 - local databases, logs and historical collection directories;
 - adapted notes from third-party marketing-skill repositories.
 
-## Release decision
+## Release decisions
 
-Do not publish until the maintainer confirms:
-
-1. ownership or permission for the internal business-rule lineage;
-2. ownership or permission for the copyright holder name used in `LICENSE`;
-3. that no private data or credential-bearing file is accidentally added later;
-4. the final license text and repository visibility.
+1. Internal business-rule lineage: confirmed on 2026-12-17.
+2. Copyright holder in `LICENSE`: confirmed as `h4zZ`.
+3. The owner must still ensure no private data or credential-bearing file is accidentally added in future contributions.
+4. License: MIT; repository visibility: public.

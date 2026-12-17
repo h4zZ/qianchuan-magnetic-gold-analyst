@@ -7,7 +7,7 @@ not displayed inside the normal user tutorial.
 
 - Repository name: `ecommerce-ad-analyst`
 - Owner: `h4zZ`
-- Visibility decision: private during review, public only after approval
+- Visibility: public
 - Do not initialize with a README, LICENSE or `.gitignore` when pushing the
   prepared release directory.
 

@@ -2,13 +2,13 @@
 
 [![Python](https://img.shields.io/badge/Python-3.10%2B-3776AB)](https://www.python.org/)
 [![Platform](https://img.shields.io/badge/Platform-Windows%20%7C%20macOS%20%7C%20Linux-informational)](#%E5%AE%89%E8%A3%85)
-[![License](https://img.shields.io/badge/License-Pending%20Confirmation-yellow)](PROVENANCE.md)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 
 **English:** A local-first analytics toolkit for ecommerce advertising CSV data. Clean fields, calculate ROI and order metrics, diagnose campaigns, products and creatives, and generate JSON, Markdown, HTML and Excel reports.
 
 **中文：** 本地优先的电商广告 CSV 分析工具：清洗字段、计算 ROI 与订单指标、诊断广告计划、商品和视频表现，并生成 JSON、Markdown、HTML、Excel 报告。
 
-> 发布候选版 `0.1.0`。所有示例数据和示例报告均为虚构数据。工具只读分析，不登录广告平台，不读取 Cookie，也不会修改预算、出价或计划状态。许可证与来源确认见 [PROVENANCE.md](PROVENANCE.md)。
+> 公开版 `0.1.0`。所有示例数据和示例报告均为虚构数据。工具只读分析，不登录广告平台，不读取 Cookie，也不会修改预算、出价或计划状态。许可证与来源说明见 [PROVENANCE.md](PROVENANCE.md)。
 
 ![示例报告预览](examples/sample-report/preview.png)
 
@@ -470,7 +470,7 @@ No credentials are required. Report security issues privately as described in [S
 
 ## 许可证与来源
 
-`LICENSE` 当前为 MIT 候选文本。是否可按 MIT 公开，仍需维护者确认来源与权利后决定；详细分类见 [PROVENANCE.md](PROVENANCE.md) 和 [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md)。
+`LICENSE` 使用 MIT。来源与依赖审查见 [PROVENANCE.md](PROVENANCE.md) 和 [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md)。
 
 ## 项目名称 / Project names
 

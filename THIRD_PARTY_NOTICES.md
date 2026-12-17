@@ -1,7 +1,7 @@
 # Third-Party Notices
 
-Status: release candidate. Dependencies listed here are installed by users or by
-CI; they are not vendored into this repository.
+Status: published. Dependencies listed here are installed by users or by CI;
+they are not vendored into this repository.
 
 ## Runtime dependencies
 
@@ -60,9 +60,6 @@ local databases and logs.
 
 ## Ownership note
 
-Before publishing, the maintainer must confirm ownership or permission for any
-business logic or rule design intentionally migrated from the internal source
-project. See `PROVENANCE.md` for the detailed provenance review. This repository
-currently contains a new standalone implementation plus generic rules; it does
-not include the source project's collector, credentials, browser state, private
-data, or third-party skill documents.
+The repository owner confirmed on 2026-12-17 that the project is
+self-developed/organized with Codex and approved public release under MIT. See
+`PROVENANCE.md` for the provenance review.
