@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+build/
+dist/
+*.egg-info/
+
+# Local input and output data
+data/
+reports/
+output/
+*.sqlite3
+*.sqlite3-*
+*.local.csv
+.env
+.tmp/
+
+# OS editors
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Keep published examples
+!examples/sample-data/*.csv
+!examples/sample-report/*.html
+!examples/sample-report/*.png

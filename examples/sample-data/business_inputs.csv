@@ -1,0 +1,4 @@
+﻿product_id,product_name,unit_price,cogs,fulfillment_cost,payment_fee_rate,other_variable_cost,refund_rate,return_rate,cancel_rate,stock_available,min_daily_budget,max_daily_budget,capacity_orders_per_day,sku_status,notes
+sku_001,Product One,139,55,12,2%,3,5%,2%,1%,500,200,600,500,active,fictional sample
+sku_002,Product Two,89,60,10,2%,2,8%,4%,1%,120,100,260,200,active,fictional sample
+sku_003,Product Three,199,75,15,2%,4,6%,2%,1%,280,80,220,300,active,fictional sample

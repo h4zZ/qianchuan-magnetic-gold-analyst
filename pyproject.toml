@@ -1,0 +1,32 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ecommerce-ad-analyst"
+version = "0.1.0"
+description = "An open-source analytics toolkit for ecommerce advertising data."
+readme = "README.md"
+requires-python = ">=3.10"
+license = "MIT"
+authors = [{ name = "h4zZ" }]
+keywords = ["ecommerce", "advertising", "analytics", "roi", "csv", "reporting"]
+classifiers = [
+  "Development Status :: 3 - Alpha",
+  "Intended Audience :: End Users/Desktop",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.10",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Topic :: Office/Business :: Financial :: Accounting",
+]
+dependencies = ["openpyxl>=3.1,<4"]
+
+[project.optional-dependencies]
+dev = []
+
+[project.scripts]
+ecommerce-ad-analyst = "ecommerce_ad_analyst.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
